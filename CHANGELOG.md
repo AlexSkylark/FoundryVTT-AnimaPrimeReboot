@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.9.1 — 2026-12-26
+
+The system itself is that of 0.9.0.
+
+### Changed
+
+- The repository has a new name, [FoundryVTT-AnimaPrimeReboot](https://github.com/AlexSkylark/FoundryVTT-AnimaPrimeReboot). The system now takes its updates from there; an installed 0.9.0 finds this version by itself.
+
 ## 0.9.0 — 2026-12-24
 
 The first public version of the rewrite for Foundry 14, for a first session at the table. It replaces the system "animaprime" for Foundry 11; worlds of that system are [converted](https://github.com/AlexSkylark/FoundryVTT-AnimaPrimeReboot/blob/main/tools/converter-package/README.md).
